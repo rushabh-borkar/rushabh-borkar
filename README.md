@@ -1,167 +1,66 @@
-<div align="center">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-art/header-dark.svg">
+  <img src="./profile-art/header-light.svg" width="100%" alt="Rushabh Borkar | Machine learning and backend engineering | Hyderabad, India">
+</picture>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=180&section=header&text=Rushabh%20Borkar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=ML%20Engineer%20%7C%20Backend%20Developer%20%7C%20Hyderabad%2C%20India&descSize=16&descAlignY=58" width="100%" alt="Header"/>
+I’m a **B.Tech student in Computer Science (AI & ML)** at IARE Hyderabad, graduating in 2029. I build computer vision systems and Python APIs. I like digging into the mistakes that high accuracy can hide.
 
-<a href="https://github.com/rushabh-borkar">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=640&lines=Building+production-ready+ML+systems;Computer+Vision+%7C+Deep+Learning+%7C+GNNs;FastAPI+%7C+WebSockets+%7C+Supabase;Turning+notebooks+into+real+services" alt="Typing SVG"/>
-</a>
+**Open to ML engineering internships** &nbsp; · &nbsp; [Email](mailto:rushabh.borkar12@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/rushabh-borkar/) &nbsp; · &nbsp; [LeetCode](https://leetcode.com/u/LunarX/)
 
-<br/><br/>
+## Selected projects
 
-<img src="https://komarev.com/ghpvc/?username=rushabh-borkar&color=2563EB&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views"/>
-<img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-0F172A?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
-<img src="https://img.shields.io/badge/Open%20to-Internships-10B981?style=flat-square" alt="Open to internships"/>
+### [Elliptic](https://github.com/rushabh-borkar/GNN-based-fraud-detection) · Fraud detection on transaction graphs
 
-</div>
+Do neighboring transactions help identify illicit Bitcoin transfers? I [compared five models](https://github.com/rushabh-borkar/GNN-based-fraud-detection/blob/main/experiment.py) on a graph of **203,769 transactions**. With the same 21 features and chronological splits, the random forest led on validation average precision.
 
----
-
-## 👋 About Me
-
-I build machine learning systems and backends, with a focus on the parts tutorials skip: class imbalance, data leakage, evaluation traps, and getting models from notebooks into production.
-
-- 🎓 B.Tech CSE (AI/ML) student at IARE, Hyderabad
-- 🔭 Working on real-time computer vision, graph neural networks, and async backends
-- 🌱 Currently learning ONNX/TensorRT, agentic AI workflows, and distributed systems
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge&logoColor=black)
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-### 🛡️ [GuardianX](https://github.com/rushabh-borkar/GuardianX)
-AI-powered emergency detection from multi-camera feeds. Concurrent YOLOv8 inference classifies incidents (fire, violence, hazards), a FastAPI backend pushes alerts over WebSockets, and a React + Leaflet dashboard shows them live on a map.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logoColor=black)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-### 🤝 [MentorMatch-AI](https://github.com/rushabh-borkar/MentorMatch-AI) · *In progress*
-Mentorship platform with role-based access (student, mentor, admin) via Supabase Auth. Multi-factor scoring across skills, career paths, and knowledge gaps, with a human-readable explanation for every match.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-
-### 🕸️ [GNN-based Fraud Detection](https://github.com/rushabh-borkar/GNN-based-fraud-detection) · [Fraud Detection ML](https://github.com/rushabh-borkar/fraud-detection-ml)
-Graph neural networks that model transaction topology to uncover fraud rings. Handles extreme class imbalance (>99:1) using PR-AUC, F-Beta weighting, and strict temporal splits to prevent look-ahead leakage.
-
-![PyTorch Geometric](https://img.shields.io/badge/PyTorch_Geometric-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-
-### 🏭 [Predictive Maintenance](https://github.com/rushabh-borkar/Predictive-Maintenance-Machine-Failure-Prediction)
-Predicts machine failures from sensor data (rotational speed, torque, tool wear, heat) using multivariate classification.
-
-### ☄️ [Asteroid Hazard Classifier](https://github.com/rushabh-borkar/Near-Earth-Asteroid-Hazard-Classification-using-Logistic-Regression)
-Logistic regression built from scratch in NumPy, with custom batch gradient descent and precision-recall threshold tuning on NASA data.
-
----
-
-## 🧪 Deep Learning & Computer Vision
-
-| Project | Focus | Stack |
-| :-- | :-- | :-- |
-| [Diabetic Retinopathy Detection](https://github.com/rushabh-borkar/Diabetic-retinopathy-detection) | Retinal fundus image grading | PyTorch, CNN |
-| [Cassava Leaf Disease Classification](https://github.com/rushabh-borkar/Cassava-Leaf-Disease-Classification) | Plant disease diagnosis | PyTorch |
-| [Smart Attendance System](https://github.com/rushabh-borkar/-Smart-Attendance-System) | Real-time face detection and logging | OpenCV, Python |
-| [CIFAR-10 CNN](https://github.com/rushabh-borkar/CIFAR-10-CNN) | Depth, BatchNorm, dropout benchmarks | PyTorch |
-| [MNIST Classifier](https://github.com/rushabh-borkar/MNSIT) | Digit recognition pipeline | Deep Learning |
-| [Churn Prediction](https://github.com/rushabh-borkar/ChurnPrediction) | Customer retention modeling | scikit-learn, Pandas |
-
----
-
-## ☕ Java & Other Projects
-
-- 💸 [Splitwise Java](https://github.com/rushabh-borkar/splitwise-java): expense splitting with greedy debt simplification
-- 🏦 [Banking System](https://github.com/rushabh-borkar/BANKING-SYSTEM-USING-BASIC-JAVA-): OOP banking simulation with transaction audit trails
-- 🎮 [Snake Game](https://github.com/rushabh-borkar/snake-game-java) and [2D Adventure](https://github.com/rushabh-borkar/2D-Adventure): game loops, tile maps, collision handling
-- ⭕ [Tic Tac Toe](https://github.com/rushabh-borkar/TicTacToe) and [Rock Paper Scissors](https://github.com/rushabh-borkar/RockPaperScissorGame)
-- 🔮 [Predictive Analysis (C#)](https://github.com/rushabh-borkar/Predictive-Analysis-with-C-Sharp-C-)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=rushabh-borkar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="49%"/>
-  <img src="https://streak-stats.demolab.com?user=rushabh-borkar&theme=tokyonight&hide_border=true" alt="Streak Stats" width="49%"/>
-  <br/>
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=rushabh-borkar&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="55%"/>
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
+<p>
+<a href="https://github.com/rushabh-borkar/GNN-based-fraud-detection/blob/main/results/runs.csv">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rushabh-borkar/rushabh-borkar/output/github-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/rushabh-borkar/rushabh-borkar/output/github-snake.svg" alt="Contribution Snake" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-art/elliptic-dark.svg">
+    <img src="./profile-art/elliptic-light.svg" width="600" alt="Mean validation average precision over three seeds. Random forest 0.7103, MLP 0.6308, GraphSAGE 0.5623, 2-layer GCN 0.2986, 4-layer GCN 0.2424.">
   </picture>
-</div>
+</a>
+</p>
 
----
+On later data, the forest was [**94.75% accurate**](https://github.com/rushabh-borkar/GNN-based-fraud-detection/blob/main/results/metrics.json) but missed **376 of 636** illicit transactions. In the [final seven periods](https://github.com/rushabh-borkar/GNN-based-fraud-detection/blob/main/results/errors_by_period.csv), it caught just 2 of 169.
 
-## 🌱 Currently Learning
+`PyTorch Geometric` `scikit-learn` `TreeSHAP`
 
-- Graph Neural Networks (multi-hop fraud topology)
-- ONNX / TensorRT quantization and edge inference
-- Agentic AI workflows and tool-calling architectures
-- Distributed systems and microservices
-- Advanced Java DSA and system design
+### [Retina Atlas](https://github.com/rushabh-borkar/Diabetic-retinopathy-detection) · Diabetic retinopathy grading
 
----
+I trained ResNet-18 to grade retinal photos on a five-level scale and built a [3D viewer](https://github.com/rushabh-borkar/Diabetic-retinopathy-detection/blob/main/retina_atlas/index.html). When I tested the [API](https://github.com/rushabh-borkar/Diabetic-retinopathy-detection/blob/main/api.py) on held-out photos, the model matched **298 of 366 grades (81.4%)**. This is an educational prototype.
 
-## 📫 Let's Connect
+`PyTorch` `OpenCV` `FastAPI`
 
-<div align="center">
+### [GuardianX](https://github.com/rushabh-borkar/GuardianX) · Live camera alerts
 
-<a href="mailto:rushabh.borkar12@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://linkedin.com/in/rushabh-borkar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/rushabh-borkar"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+A fire can appear in hundreds of consecutive video frames. I added a [10-second cooldown](https://github.com/rushabh-borkar/GuardianX/blob/main/backend/app/ai/incident_manager.py) per camera and incident type so the prototype can suppress repeated detections without muting the entire feed.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=120&section=footer" width="100%" alt="Footer"/>
+`YOLOv8` `OpenCV` `WebSockets`
 
-</div>
+### [Telco churn](https://github.com/rushabh-borkar/ChurnPrediction) · Prediction service
+
+I [compared logistic regression and XGBoost](https://github.com/rushabh-borkar/ChurnPrediction/blob/main/code.ipynb) and tested a 50/50 blend of their predictions. My [API](https://github.com/rushabh-borkar/ChurnPrediction/blob/main/main.py) returns the churn probability and the cutoff so the Streamlit app can show how it classified each customer. [Docker Compose](https://github.com/rushabh-borkar/ChurnPrediction/blob/main/docker-compose.yml) starts both services.
+
+`XGBoost` `FastAPI` `Docker`
+
+## What I’m working on
+
+- **Language models** — I’ve built a Transformer block in PyTorch. I’m working through next-token prediction and training loss, and learning how agents call tools.
+- **EV charging** — I built a simulator that tracks charging costs and penalizes a missed charge target at departure. Next I’ll compare a reinforcement learning policy with simple charging schedules.
+- **Open source** — I [reported a data-loading bug in Neural-LAM](https://github.com/mllam/neural-lam/issues/963) and tested a Zarr 3 workaround that let me generate all eight graph files for the DANRA weather example.
+
+## More code
+
+[Expense splitting in Java](https://github.com/rushabh-borkar/splitwise-java) &nbsp; · &nbsp; [Logistic regression from scratch](https://github.com/rushabh-borkar/Near-Earth-Asteroid-Hazard-Classification-using-Logistic-Regression) &nbsp; · &nbsp; [NumPy exercises](https://github.com/rushabh-borkar/TensorTonic-Solutions)
+
+<details>
+<summary>Contribution snake</summary>
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rushabh-borkar/rushabh-borkar/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/rushabh-borkar/rushabh-borkar/output/github-snake.svg" width="100%" alt="Snake animation following my GitHub contributions">
+</picture>
+</details>
